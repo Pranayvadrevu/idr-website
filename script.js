@@ -40,11 +40,26 @@ document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 document.getElementById('contact-form').addEventListener('submit', function(e) {
   e.preventDefault();
   const btn = this.querySelector('button[type="submit"]');
+  const successMsg = document.getElementById('form-success');
+
   btn.textContent = 'Sending…';
   btn.disabled = true;
+
   setTimeout(() => {
-    document.getElementById('form-success').style.display = 'block';
-    btn.textContent = 'Submitted ✓';
-    btn.style.background = '#22c55e';
+    // Show success message
+    successMsg.style.display = 'block';
+
+    // Reset form fields
+    this.reset();
+
+    // Reset button
+    btn.textContent = 'Submit →';
+    btn.disabled = false;
+    btn.style.background = '';
+
+    // Hide success message after 4 seconds
+    setTimeout(() => {
+      successMsg.style.display = 'none';
+    }, 4000);
   }, 900);
 });
