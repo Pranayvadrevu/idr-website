@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" width="420" height="100">
+  <!-- ── ICON ── -->
+  <polygon points="50,6 90,28 90,72 50,94 10,72 10,28"
+           fill="#0a0f1e" stroke="#ff6a00" stroke-width="2.5"/>
+  <polygon points="50,22 78,37 50,52 22,37"
+           fill="#ff6a00" opacity="0.85"/>
+  <polygon points="22,37 50,52 50,78 22,63"
+           fill="#ff6a00" opacity="0.3"/>
+  <polygon points="78,37 50,52 50,78 78,63"
+           fill="#ff6a00" opacity="0.15"/>
+  <line x1="50" y1="52" x2="50" y2="78"
+        stroke="#ff6a00" stroke-width="1.5" opacity="0.6"/>
+  <line x1="50" y1="52" x2="22" y2="37"
+        stroke="#ff6a00" stroke-width="1.5" opacity="0.6"/>
+  <line x1="50" y1="52" x2="78" y2="37"
+        stroke="#ff6a00" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- ── TEXT ── -->
+  <!-- "IDR" wordmark -->
+  <text x="112" y="58"
+        font-family="'Courier New', monospace"
+        font-weight="700"
+        font-size="38"
+        letter-spacing="-1"
+        fill="#0a0f1e">ID</text>
+  <text x="178" y="58"
+        font-family="'Courier New', monospace"
+        font-weight="700"
+        font-size="38"
+        letter-spacing="-1"
+        fill="#ff6a00">R</text>
+
+  <!-- Divider line -->
+  <line x1="210" y1="30" x2="210" y2="72"
+        stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- "Institute of Digital Risk" -->
+  <text x="224" y="43"
+        font-family="'Courier New', monospace"
+        font-size="11"
+        font-weight="700"
+        letter-spacing="2"
+        fill="#0a0f1e">INSTITUTE OF</text>
+  <text x="224" y="62"
+        font-family="'Courier New', monospace"
+        font-size="11"
+        font-weight="700"
+        letter-spacing="2"
+        fill="#ff6a00">DIGITAL RISK</text>
+</svg>
